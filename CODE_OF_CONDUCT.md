@@ -1,11 +1,11 @@
 # Code of Conduct
 
-Credda is a small community. This is short on purpose.
+Achilles is a small community. This is short on purpose.
 
 ## The standard
 
-Be respectful and act in good faith. In any Credda space, whether that's issues,
-pull requests, discussions, or email, we expect:
+Be respectful and act in good faith. In any Achilles space, whether that's
+issues, pull requests, discussions, or email, we expect:
 
 - Courtesy and patience, especially with people who know less than you do.
 - Good-faith, constructive feedback aimed at ideas and code, not people.
@@ -15,7 +15,7 @@ pull requests, discussions, or email, we expect:
 We won't tolerate harassment, personal attacks, discriminatory or demeaning
 language, sexualized content, intimidation, publishing others' private
 information, or sustained disruption. This applies to everyone equally:
-contributors, maintainers, and the Credda team.
+contributors, maintainers, and the Achilles team.
 
 ## Scope
 

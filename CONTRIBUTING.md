@@ -1,33 +1,30 @@
-# Contributing to Credda
+# Contributing to Achilles
 
 Thanks for your interest. This file is the org-wide default for repositories
-under [`Credda-io`](https://github.com/Credda-io). The engine
-([`core`](https://github.com/Credda-io/core)) is private, so most external
-contribution happens on the surfaces you can actually reach:
+under [`Credda-io`](https://github.com/Credda-io). Achilles is pre-release. The
+engine is private, so outside contribution happens on the public repositories:
 
-- [`action`](https://github.com/Credda-io/action), the GitHub Action launcher
+- [`action`](https://github.com/Credda-io/action), the launcher that fetches the
+  engine in CI and verifies its digest
 - [`ci-verdict`](https://github.com/Credda-io/ci-verdict), which decides whether
   a red CI run is your bug or the runner's
 - [`repro-check`](https://github.com/Credda-io/repro-check), which reads an issue
   body and reports what is missing before anyone tries to reproduce it
 - [`toolshed`](https://github.com/Credda-io/toolshed), the demo and teaching
   corpus whose every bug is deliberate
-- [`credda-cli`](https://github.com/Credda-io/credda-cli),
-  [`credda-js`](https://github.com/Credda-io/credda-js),
-  [`credda-go`](https://github.com/Credda-io/credda-go) and
-  [`credda-mcp`](https://github.com/Credda-io/credda-mcp), the clients for the
-  Credda API
 
-All four clients are MIT licensed.
+Each repository's own README and LICENSE say how to build it, test it and use
+it.
 
 ## Ways to help
 
-- **Report a bug** you hit while running the Action, a client, or one of the
-  tools. Open an issue with the *Bug report* template.
-- **Tell us where Credda got it wrong on your repository.** A case where it
-  reproduced a failure and named the wrong cause, or could not derive a check
-  from a report that a person could have, is the most valuable issue we receive.
-  Include the run URL, the investigation id, and what the cause actually was.
+- **Report a bug** you hit in one of the public repositories. Open an issue
+  with the *Bug report* template.
+- **Tell us where Achilles got it wrong.** If you are working with us as an
+  early team, a case where it reproduced a failure and named the wrong cause,
+  or could not derive a check from a report that a person could have, is the
+  most valuable issue we receive. Include the run URL, the investigation id, and
+  what the cause actually was.
 - **Report a security issue** privately. See [SECURITY.md](./SECURITY.md). Never
   in a public issue.
 - **Improve the docs.** Corrections and clarifications are always welcome.
@@ -56,12 +53,12 @@ For repositories that accept them:
 
 ## The one thing we won't merge
 
-Credda rests on a short list of invariants. A change that violates one gets
+Achilles rests on a short list of invariants. A change that violates one gets
 declined regardless of how good it is otherwise.
 
-1. **Credda proposes and never merges.** No change may add a merge, an
+1. **Achilles proposes and never merges.** No change may add a merge, an
    auto-approve, a push to a protected branch, or any other path by which
-   Credda's output reaches a default branch without a human.
+   Achilles's output reaches a default branch without a human.
 2. **No claim without evidence.** Every material claim in a report cites a
    recorded artifact: a command, its exit code, its failure signature, the file
    and line. Nothing may report a stage that did not run, and a stage that did

@@ -1,44 +1,71 @@
 <!--
-  THE CREDDA ORGANISATION PROFILE.
+  THE ACHILLES ORGANISATION PROFILE.
 
-  GitHub renders this one file at the top of https://github.com/Credda-io. It is
-  deliberately a single image and nothing else: every word a visitor reads is
-  inside banner.svg.
+  GitHub renders this file at the top of https://github.com/Credda-io. The org
+  handle keeps its old name for now; the rename has its own change.
 
-  WHAT THIS REPLACED, AND WHY. This page was a long README describing a 0-100
-  reliability score -- the retired product. Before that, the same banner under
-  the CodeReef name was headed AUTONOMOUS BUG REPRODUCTION, and that is the more
-  useful mistake to remember: nothing in it was false, and it still sold the
-  wrong thing. Reproduction is the part of the job a customer never wanted done
-  for them. They wanted the fix. The banner now says so.
+  Keep it short and keep it true. Achilles is pre-release: nothing here may say
+  the product is live, free or installable today. No metric, no count, no
+  benchmark score. The status line below is the one sentence to edit when that
+  changes.
 
-  KEEP THE BANNER FREE OF ANYTHING THAT EXPIRES. The letterforms are outlined
-  paths, so a sentence in there is only correct until someone remembers to
-  regenerate it. No metric, no count, no benchmark score, no date. STATUS lives
-  in the alt text below -- one line to edit, no regeneration -- which is why the
-  banner can describe the product while the alt text carries where the build is.
+  The wordmark files in ./assets/ are copied byte for byte from the brand kit.
+  See assets/README.md. Do not redraw or resize them here.
 
-  The two attributes below are the exception, and they are not decoration. The
-  alt text is what a screen reader announces and what a search index sees, so it
-  carries the same claim the picture makes rather than naming the file. Neither
-  renders visibly, so the page still reads as one image.
-
-  banner.svg is GENERATED. Do not hand-edit it -- the letterforms are outlined
-  paths and there is no live text to find. Change the copy, the palette or the
-  timing in ../tools/build_banner.py and run:
-
-      python3 -m venv .venv && ./.venv/bin/pip install "fonttools[woff]" brotli
-      ./.venv/bin/python tools/build_banner.py
-
-  (A venv is needed on macOS: the system Python refuses `pip install` under
-  PEP 668.)
-
-  If GitHub ever fails to resolve the relative path on the org page, the same
-  file is reachable absolutely:
-  https://raw.githubusercontent.com/Credda-io/.github/main/profile/banner.svg
+  banner.svg is no longer shown on this page. It still carries the old name and
+  is left in place until someone decides to rebuild or retire it.
 -->
 
-<a href="https://credda.io">
-  <img src="./banner.svg" width="880"
-       alt="Credda. Anyone can tell you it is broken; Credda opens the pull request. Credda finds the security risks and the bugs in a company's production and QA environments and opens the pull request that fixes them: it runs in your own CI, reproduces the reported failure, finds what actually caused it, writes the patch, and proves it with a test that fails before and passes after. A person reviews the diff; Credda never merges. Every stage runs today, including the fix, and a patch is only ever published when a test proves it.">
-</a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/achilles-wordmark-white-transparent.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/achilles-wordmark-black-transparent.png">
+    <img alt="Achilles" src="./assets/achilles-wordmark-black-transparent.png" width="360">
+  </picture>
+</p>
+
+<p align="center"><b>Code Security and Quality for the Agentic Era.</b></p>
+
+**Status: pre-release.** Achilles is not sold or installable today. We are
+building it with a small group of early teams.
+
+## What we are building
+
+Achilles finds security risks and bugs in software and proposes the fix as a
+pull request. Every finding cites the evidence behind it. Every fix comes with a
+test that fails before the change and passes after it. A person reviews every
+change: Achilles proposes and never merges.
+
+The engine is private. The repositories below are public.
+
+## Public repositories
+
+| Repository | What it is |
+| --- | --- |
+| [`action`](https://github.com/Credda-io/action) | The launcher for the engine in CI. It fetches the engine and verifies its digest before it runs. |
+| [`ci-verdict`](https://github.com/Credda-io/ci-verdict) | Tells a broken test from a broken runner in a failing GitHub Actions run. Zero dependencies. |
+| [`repro-check`](https://github.com/Credda-io/repro-check) | Checks whether a bug report holds enough to reproduce it. A zero-dependency linter for issue bodies. |
+| [`toolshed`](https://github.com/Credda-io/toolshed) | A practice app with deliberate bugs and vulnerabilities, and a filed report for each. Try a security and QA agent here, not on your own code. Do not deploy it. |
+| [`.github`](https://github.com/Credda-io/.github) | This page, and the default contributing, security and support files for the organisation. |
+
+## Security
+
+Report a vulnerability privately to
+[security@credda.io](mailto:security@credda.io?subject=Security%20disclosure),
+or open a private security advisory on the repository it affects. Never in a
+public issue. The full policy is in
+[SECURITY.md](https://github.com/Credda-io/.github/blob/main/SECURITY.md).
+
+## Support
+
+For a bug in one of the public repositories, open an issue on that repository.
+For anything else, email [support@credda.io](mailto:support@credda.io).
+[SUPPORT.md](https://github.com/Credda-io/.github/blob/main/SUPPORT.md) says
+which channel handles what.
+
+## Elsewhere
+
+- Website: [credda.io](https://credda.io)
+- LinkedIn: [linkedin.com/company/achillessec](https://www.linkedin.com/company/achillessec)
+
+Achilles is built by Credda, Inc.

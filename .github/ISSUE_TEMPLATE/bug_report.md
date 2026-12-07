@@ -1,6 +1,6 @@
 ---
 name: Bug report
-about: Something in the Action, a client, or one of the tools isn't working
+about: Something in action, ci-verdict, repro-check or toolshed isn't working
 title: "[bug] "
 labels: bug
 ---
@@ -17,16 +17,16 @@ What you expected to happen instead.
 3.
 
 **The run**
-If this came from a Credda run, paste the Actions run URL and the investigation
+If this came from an Achilles run, paste the CI run URL and the investigation
 id. They let us trace one run end to end, which is usually the difference
 between a same-day answer and a week of guessing.
 
-**If Credda got the finding wrong**
+**If Achilles got the finding wrong**
 What it reported, and what the cause actually turned out to be. This is the most
 useful kind of report we get.
 
 **Environment**
-- Surface: (`action` / `credda-cli` / `credda-js` / `credda-go` / `credda-mcp` / `ci-verdict` / `repro-check` / other)
+- Surface: (`action` / `ci-verdict` / `repro-check` / `toolshed` / other)
 - Version or package version:
 - OS / runtime (if relevant):
 
