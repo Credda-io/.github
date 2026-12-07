@@ -29,6 +29,7 @@ from __future__ import annotations
 
 import re
 from pathlib import Path
+from urllib.parse import urlsplit
 
 from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.ttLib import TTFont
@@ -564,6 +565,44 @@ TEMPLATE = (
 ).replace("{w1}", str(W - 1)).replace("{h1}", str(H - 1))
 
 
+# The only absolute URLs the banner may carry are the SVG and XLink namespace
+# names, which are identifiers and are never fetched. A prefix test such as
+# startswith("http://www.w3.org") also passes http://www.w3.org.evil.example/
+# and http://www.w3.org@evil.example/, so parse each URL and compare the host
+# exactly. Any href, src or url() that is not a same-document "#id" fragment is
+# stray as well: that catches protocol-relative //host, data: and relative
+# references, which carry no "http" for a URL regex to find.
+NAMESPACE_HOST = "www.w3.org"
+_ABSOLUTE_URL = re.compile(r"[a-z][a-z0-9+.-]*://[^\"'\s<>)]+", re.IGNORECASE)
+_REFERENCE = re.compile(
+    r"""(?:\b(?:href|src)\s*=\s*["']([^"']*)["'])|(?:url\(\s*["']?([^"')]*))""",
+    re.IGNORECASE,
+)
+
+
+def is_namespace_url(url: str) -> bool:
+    try:
+        parts = urlsplit(url)
+        return (
+            parts.scheme.lower() in ("http", "https")
+            and parts.hostname == NAMESPACE_HOST
+            and parts.username is None
+            and parts.password is None
+            and parts.port is None
+        )
+    except ValueError:  # a malformed port or bracketed host is not a namespace
+        return False
+
+
+def stray_urls(svg: str) -> list[str]:
+    stray = [m for m in _ABSOLUTE_URL.findall(svg) if not is_namespace_url(m)]
+    for href, url in _REFERENCE.findall(svg):
+        ref = (href or url).strip()
+        if not ref.startswith("#"):
+            stray.append(ref)
+    return stray
+
+
 if __name__ == "__main__":
     out = build()
     OUT.parent.mkdir(parents=True, exist_ok=True)
@@ -579,8 +618,7 @@ if __name__ == "__main__":
     low = out.lower()
     assert "<script" not in low and "javascript:" not in low
     assert "@import" not in low and "@font-face" not in low
-    stray = [m for m in re.findall(r'https?://[^"\s]+', out)
-             if not m.startswith("http://www.w3.org")]
+    stray = stray_urls(out)
     assert not stray, stray
     assert "<title" in low and "prefers-reduced-motion" in low
     print("checks: well-formed XML, no script, no font-face/import, "
