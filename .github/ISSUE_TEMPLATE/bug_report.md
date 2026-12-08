@@ -35,4 +35,4 @@ Logs, screenshots, or context. Please redact secrets, tokens, and anything from
 a private repository you would not want in a public thread.
 
 > Security vulnerability? Don't file it here. See
-> [SECURITY.md](https://github.com/Credda-io/.github/blob/main/SECURITY.md).
+> [SECURITY.md](https://github.com/achilleshq/.github/blob/main/SECURITY.md).

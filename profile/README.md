@@ -1,7 +1,7 @@
 <!--
   THE ACHILLES ORGANISATION PROFILE.
 
-  GitHub renders this file at the top of https://github.com/Credda-io. The org
+  GitHub renders this file at the top of https://github.com/achilleshq. The org
   handle keeps its old name for now; the rename has its own change.
 
   Keep it short and keep it true. Achilles is pre-release: nothing here may say
@@ -42,11 +42,11 @@ The engine is private. The repositories below are public.
 
 | Repository | What it is |
 | --- | --- |
-| [`action`](https://github.com/Credda-io/action) | The launcher for the engine in CI. It fetches the engine and verifies its digest before it runs. |
-| [`ci-verdict`](https://github.com/Credda-io/ci-verdict) | Tells a broken test from a broken runner in a failing GitHub Actions run. Zero dependencies. |
-| [`repro-check`](https://github.com/Credda-io/repro-check) | Checks whether a bug report holds enough to reproduce it. A zero-dependency linter for issue bodies. |
-| [`toolshed`](https://github.com/Credda-io/toolshed) | A practice app with deliberate bugs and vulnerabilities, and a filed report for each. Try a security and QA agent here, not on your own code. Do not deploy it. |
-| [`.github`](https://github.com/Credda-io/.github) | This page, and the default contributing, security and support files for the organisation. |
+| [`action`](https://github.com/achilleshq/action) | The launcher for the engine in CI. It fetches the engine and verifies its digest before it runs. |
+| [`ci-verdict`](https://github.com/achilleshq/ci-verdict) | Tells a broken test from a broken runner in a failing GitHub Actions run. Zero dependencies. |
+| [`repro-check`](https://github.com/achilleshq/repro-check) | Checks whether a bug report holds enough to reproduce it. A zero-dependency linter for issue bodies. |
+| [`toolshed`](https://github.com/achilleshq/toolshed) | A practice app with deliberate bugs and vulnerabilities, and a filed report for each. Try a security and QA agent here, not on your own code. Do not deploy it. |
+| [`.github`](https://github.com/achilleshq/.github) | This page, and the default contributing, security and support files for the organisation. |
 
 ## Security
 
@@ -54,13 +54,13 @@ Report a vulnerability privately to
 [security@credda.io](mailto:security@credda.io?subject=Security%20disclosure),
 or open a private security advisory on the repository it affects. Never in a
 public issue. The full policy is in
-[SECURITY.md](https://github.com/Credda-io/.github/blob/main/SECURITY.md).
+[SECURITY.md](https://github.com/achilleshq/.github/blob/main/SECURITY.md).
 
 ## Support
 
 For a bug in one of the public repositories, open an issue on that repository.
 For anything else, email [support@credda.io](mailto:support@credda.io).
-[SUPPORT.md](https://github.com/Credda-io/.github/blob/main/SUPPORT.md) says
+[SUPPORT.md](https://github.com/achilleshq/.github/blob/main/SUPPORT.md) says
 which channel handles what.
 
 ## Elsewhere

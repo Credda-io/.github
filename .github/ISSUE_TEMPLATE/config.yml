@@ -1,11 +1,11 @@
 blank_issues_enabled: false
 contact_links:
   - name: Security vulnerability
-    url: https://github.com/Credda-io/.github/blob/main/SECURITY.md
+    url: https://github.com/achilleshq/.github/blob/main/SECURITY.md
     about: Please report security issues privately, never as a public issue.
   - name: Where to get help
-    url: https://github.com/Credda-io/.github/blob/main/SUPPORT.md
+    url: https://github.com/achilleshq/.github/blob/main/SUPPORT.md
     about: Which channel handles which kind of question.
   - name: About Achilles
-    url: https://github.com/Credda-io
+    url: https://github.com/achilleshq
     about: What Achilles is, its status (pre-release), and its public repositories.

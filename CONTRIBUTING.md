@@ -1,16 +1,16 @@
 # Contributing to Achilles
 
 Thanks for your interest. This file is the org-wide default for repositories
-under [`Credda-io`](https://github.com/Credda-io). Achilles is pre-release. The
+under [`achilleshq`](https://github.com/achilleshq). Achilles is pre-release. The
 engine is private, so outside contribution happens on the public repositories:
 
-- [`action`](https://github.com/Credda-io/action), the launcher that fetches the
+- [`action`](https://github.com/achilleshq/action), the launcher that fetches the
   engine in CI and verifies its digest
-- [`ci-verdict`](https://github.com/Credda-io/ci-verdict), which decides whether
+- [`ci-verdict`](https://github.com/achilleshq/ci-verdict), which decides whether
   a red CI run is your bug or the runner's
-- [`repro-check`](https://github.com/Credda-io/repro-check), which reads an issue
+- [`repro-check`](https://github.com/achilleshq/repro-check), which reads an issue
   body and reports what is missing before anyone tries to reproduce it
-- [`toolshed`](https://github.com/Credda-io/toolshed), the demo and teaching
+- [`toolshed`](https://github.com/achilleshq/toolshed), the demo and teaching
   corpus whose every bug is deliberate
 
 Each repository's own README and LICENSE say how to build it, test it and use
