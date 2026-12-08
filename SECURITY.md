@@ -6,7 +6,7 @@ handles a report about its own code badly has refuted itself. So this policy is
 written to be held to.
 
 This file is the org-wide default for every repository under
-[`Credda-io`](https://github.com/Credda-io). Achilles is built by Credda, Inc.
+[`achilleshq`](https://github.com/achilleshq). Achilles is built by Credda, Inc.
 
 ## Reporting a vulnerability
 
@@ -84,16 +84,16 @@ standard we apply outward and not inward is marketing.
 
 **In scope**
 
-- The engine in [`core`](https://github.com/Credda-io/core). It is private, so
+- The engine in [`core`](https://github.com/achilleshq/core). It is private, so
   most reports about it will come from its observable behaviour (the published
   engine artifact, a run's output, or the sandbox) rather than from reading the
   source. That is fine; report what you observed.
 - The GitHub Action launcher in
-  [`action`](https://github.com/Credda-io/action): its resolution and digest
+  [`action`](https://github.com/achilleshq/action): its resolution and digest
   pinning, the OIDC exchange, and the permission grant a workflow makes to it.
-- [`ci-verdict`](https://github.com/Credda-io/ci-verdict),
-  [`repro-check`](https://github.com/Credda-io/repro-check), and the console and
-  site in [`web`](https://github.com/Credda-io/web).
+- [`ci-verdict`](https://github.com/achilleshq/ci-verdict),
+  [`repro-check`](https://github.com/achilleshq/repro-check), and the console and
+  site in [`web`](https://github.com/achilleshq/web).
 - The hosts `credda.io`, `api.credda.io` and `backend.credda.io`, which carry
   accounts, organisations and billing.
 
@@ -129,7 +129,7 @@ order:
 - Automated scanner output with no demonstrated, reproducible impact.
 - Missing security headers or best-practice suggestions with no exploit path.
   Those are welcome as normal issues, just not as vulnerability reports.
-- Deliberate defects in [`toolshed`](https://github.com/Credda-io/toolshed).
+- Deliberate defects in [`toolshed`](https://github.com/achilleshq/toolshed).
   Every bug in that repository is planted on purpose; it is a teaching corpus,
   and finding one of them is not a vulnerability report. If you find a bug there
   that is *not* one of the seeded ones, we would genuinely like to know.

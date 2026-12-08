@@ -26,7 +26,7 @@ artwork on dark grounds. The two files differ only in ink.
 | `credda-mark-white.png` | `core/packages/design/brand/` | The members-only profile in `.github-private` |
 
 The public profile no longer shows these. They stay because the members-only
-profile in `Credda-io/.github-private` hotlinks them with absolute
+profile in `achilleshq/.github-private` hotlinks them with absolute
 `raw.githubusercontent.com` URLs on `main`. A private repository's raw URLs need
 a token, so that profile has to load its images from this public repository.
 Deleting or renaming these files breaks that page. Update `.github-private`
