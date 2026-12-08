@@ -1,12 +1,12 @@
 # Security policy
 
-Credda's product is finding the bugs and the security vulnerabilities in
-somebody else's code and opening the pull request that fixes them. A company
-that does that and handles a report about its own code badly has refuted itself.
-So this policy is written to be held to.
+Achilles finds the bugs and the security vulnerabilities in somebody else's
+code and proposes the pull request that fixes them. A company that does that and
+handles a report about its own code badly has refuted itself. So this policy is
+written to be held to.
 
 This file is the org-wide default for every repository under
-[`Credda-io`](https://github.com/Credda-io).
+[`Credda-io`](https://github.com/Credda-io). Achilles is built by Credda, Inc.
 
 ## Reporting a vulnerability
 
@@ -42,7 +42,7 @@ A useful report usually includes:
 
 You don't need a polished write-up. A clear paragraph and a reproduction is
 plenty. If you can only get as far as "this looks wrong and I could not make it
-happen", send that too — a report we cannot reproduce is still a report, and
+happen", send that too. A report we cannot reproduce is still a report, and
 saying so is our job rather than yours.
 
 ## What to expect
@@ -62,7 +62,7 @@ find it out after the work.
 
 ## How we handle a report about ourselves
 
-The same way Credda handles a defect in a customer's repository, because a
+The same way Achilles handles a defect in a customer's repository, because a
 standard we apply outward and not inward is marketing.
 
 1. **We reproduce it before we characterise it.** A report is a claim until
@@ -70,7 +70,7 @@ standard we apply outward and not inward is marketing.
    we ran and what we saw, rather than closing it as not-a-bug.
 2. **The fix ships with a test that fails before it and passes after.** If the
    test cannot be written, the fix is not finished and we will say why.
-3. **A human reviews and merges every fix.** Credda proposes and never merges,
+3. **A human reviews and merges every fix.** Achilles proposes and never merges,
    including here.
 4. **The advisory carries the reproduction, not just a severity rating.** Where
    publishing it would arm an attack against people who have not upgraded, we
@@ -85,8 +85,8 @@ standard we apply outward and not inward is marketing.
 **In scope**
 
 - The engine in [`core`](https://github.com/Credda-io/core). It is private, so
-  most reports about it will come from its observable behaviour — the published
-  engine artifact, a run's output, or the sandbox — rather than from reading the
+  most reports about it will come from its observable behaviour (the published
+  engine artifact, a run's output, or the sandbox) rather than from reading the
   source. That is fine; report what you observed.
 - The GitHub Action launcher in
   [`action`](https://github.com/Credda-io/action): its resolution and digest
@@ -94,8 +94,6 @@ standard we apply outward and not inward is marketing.
 - [`ci-verdict`](https://github.com/Credda-io/ci-verdict),
   [`repro-check`](https://github.com/Credda-io/repro-check), and the console and
   site in [`web`](https://github.com/Credda-io/web).
-- The published API clients: `credda-cli`, `credda-js`, `credda-go`,
-  `credda-mcp`.
 - The hosts `credda.io`, `api.credda.io` and `backend.credda.io`, which carry
   accounts, organisations and billing.
 
@@ -110,9 +108,9 @@ order:
   command output and git history are untrusted data and never reach a system
   prompt. A prompt injection that gets an agent to execute something, exfiltrate
   a secret, or write outside the workspace is the second.
-- **Crossing the proposal boundary.** Anything that makes Credda merge, push to
-  a protected branch, write to a checkout it was told to leave alone, or acquire
-  a permission the workflow did not grant it.
+- **Crossing the proposal boundary.** Anything that makes Achilles merge, push
+  to a protected branch, write to a checkout it was told to leave alone, or
+  acquire a permission the workflow did not grant it.
 - **Forging the evidence.** A path that gets a claim into a report with no
   artifact behind it, or that makes a run report a stage it did not execute, is
   a security issue in a product whose whole output is evidence.
@@ -135,9 +133,9 @@ order:
   Every bug in that repository is planted on purpose; it is a teaching corpus,
   and finding one of them is not a vulnerability report. If you find a bug there
   that is *not* one of the seeded ones, we would genuinely like to know.
-- The behaviour of a repository Credda investigated. A defect Credda found in
-  your code is your defect; report it to us only if Credda's handling of it was
-  itself unsafe.
+- The behaviour of a repository Achilles investigated. A defect Achilles found
+  in your code is your defect; report it to us only if Achilles's handling of it
+  was itself unsafe.
 
 ## Safe harbor
 
@@ -161,13 +159,13 @@ These are properties you can hold us to, and they are the ones worth attacking.
   without a record is a bug in that boundary, and we want to hear about it.
 - **The local execution plane is defence in depth, not a security boundary.**
   It is documented that way in `core`, and `CREDDA_SANDBOX=docker` is what to
-  use for a repository you did not write. Please report escapes from the
-  container plane; "the local plane did not contain it" is expected and
-  documented rather than a finding.
-- **Credda proposes and never merges.** There is no merge function in the forge
-  layer, and this is not a setting.
+  use for a repository you did not write. (The variable keeps its Credda name
+  for compatibility.) Please report escapes from the container plane; "the local
+  plane did not contain it" is expected and documented rather than a finding.
+- **Achilles proposes and never merges.** There is no merge function in the
+  forge layer, and this is not a setting.
 - **No claim without evidence.** Every material claim in a report cites a
   command that ran, its exit code, its failure signature and the file and line
   it came from.
 
-Thanks for helping keep Credda and the people who run it safe.
+Thanks for helping keep Achilles and the people who use it safe.

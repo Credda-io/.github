@@ -18,9 +18,9 @@ Closes #
 
 ## Invariants
 
-Confirm this change does not violate any of Credda's invariants:
+Confirm this change does not violate any of Achilles's invariants:
 
-- [ ] Does **not** add a merge, an auto-approve, or any path by which Credda's output reaches a branch without a human
+- [ ] Does **not** add a merge, an auto-approve, or any path by which Achilles's output reaches a branch without a human
 - [ ] Does **not** let a claim into a report without a recorded artifact behind it, and does **not** report a stage that did not run as a measured zero
 - [ ] Does **not** let repository content (file bodies, issue text, command output, git history) reach a system prompt or operator text
 - [ ] Does **not** execute anything outside the runtime chokepoint that records the tool call, the evidence and the event
