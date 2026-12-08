@@ -23,7 +23,7 @@ that group, because a vulnerability report is the most sensitive mail we get.
 It is the same address we publish under RFC 9116, so you can confirm this file
 against a served artifact rather than trusting a document in a repository:
 
-- [`credda.io/.well-known/security.txt`](https://credda.io/.well-known/security.txt)
+- [`achilleshq.ai/.well-known/security.txt`](https://achilleshq.ai/.well-known/security.txt)
 - [`api.credda.io/.well-known/security.txt`](https://api.credda.io/.well-known/security.txt)
 
 If either disagrees with this file, trust the served `security.txt`.
