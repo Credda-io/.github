@@ -65,7 +65,7 @@ which channel handles what.
 
 ## Elsewhere
 
-- Website: [credda.io](https://credda.io)
+- Website: [achilleshq.ai](https://achilleshq.ai)
 - LinkedIn: [linkedin.com/company/achillessec](https://www.linkedin.com/company/achillessec)
 
 Achilles is built by Credda, Inc.
