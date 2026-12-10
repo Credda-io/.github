@@ -25,7 +25,7 @@ project or its community in public.
 ## Reporting
 
 Report unacceptable behavior to
-**[martin@credda.io](mailto:martin@credda.io?subject=Code%20of%20conduct)** with
+**[martin@achilleshq.ai](mailto:martin@achilleshq.ai?subject=Code%20of%20conduct)** with
 the subject "Code of conduct". It reaches the founder directly.
 
 Reports are handled confidentially. The maintainers review every report and
